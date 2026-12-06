@@ -1,0 +1,18 @@
+[project]
+name = "aws_dbt-snowflake"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "vamsikrishna7537", email = "138684416+vamsikrishna7537@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dbt-core>=1.12.7",
+    "dbt-snowflake>=1.12.5",
+    "snowflake-connector-python<5.0.0",
+    "sqlfmt>=0.0.3",
+]
+
+[tool.uv]
+package = false
